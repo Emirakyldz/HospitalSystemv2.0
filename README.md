@@ -39,6 +39,15 @@ The system is built with **Node.js, Express, and SQLite**, utilizing **Sequelize
 
 ---
 
+---
+
+## Accounts for testing purposes
+
+- admin@hospital.com / password123
+- <doctorname>@hospital.com / password123 --dr.sarah.johnson@hospital.com / password123
+
+---
+
 ## 📋 Installation & Setup
 
 1. **Clone the Repository**
