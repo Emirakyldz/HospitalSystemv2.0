@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | MediCare Plus</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .dashboard-container {
+      padding-top: 100px;
+    }
+
+    .dashboard-tabs {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .tab-btn {
+      background: none;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      font-weight: 500;
+      color: #666;
+    }
+
+    .tab-btn.active {
+      color: var(--primary);
+      border-bottom: 2px solid var(--primary);
+    }
+
+    .tab-content {
+      display: none;
+    }
+
+    .tab-content.active {
+      display: block;
+    }
+
+    .data-list {
+      margin-top: 1rem;
+    }
+
+    .data-item {
+      background: #fff;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+  </style>
+</head>
+
+<body>
+  <header id="header">
+    <div class="container">
+      <a href="/" class="logo">
+        <span>MediCare<span>Plus</span> Admin</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><span id="adminName" style="color: var(--primary); font-weight: 600;">Admin</span></li>
+          <li><button id="logoutBtn" class="btn-outline">Logout</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container dashboard-container">
+    <h1>Admin Dashboard</h1>
+
+    <div class="dashboard-tabs">
+      <button class="tab-btn active" data-tab="appointments">All Appointments</button>
+      <button class="tab-btn" data-tab="doctors">Manage Doctors</button>
+      <button class="tab-btn" data-tab="contacts">Messages</button>
+    </div>
+
+    <!-- Appointments Section -->
+    <div id="appointments" class="tab-content active">
+      <h2>Appointments</h2>
+      <div id="adminAppointmentsList" class="data-list">Loading...</div>
+    </div>
+
+    <!-- Doctors Section -->
+    <div id="doctors" class="tab-content">
+      <h2>Doctors</h2>
+      <button class="btn-primary" id="addDoctorBtn" style="margin-bottom: 1rem;">Add New Doctor</button>
+      <div id="adminDoctorsList" class="data-list">Loading...</div>
+    </div>
+
+    <!-- Contacts Section -->
+    <div id="contacts" class="tab-content">
+      <h2>Messages</h2>
+      <div id="adminContactsList" class="data-list">Loading...</div>
+    </div>
+  </div>
+
+  <!-- Add/Edit Doctor Modal -->
+  <div id="doctorModal" class="modal-overlay hidden">
+    <div class="modal-content">
+      <span class="close-modal" id="closeDocModal">&times;</span>
+      <h2 id="docModalTitle">Add/Edit Doctor</h2>
+      <form id="doctorForm">
+        <input type="hidden" id="docId"> <!-- Hidden ID for Edit Mode -->
+        <div class="input-group">
+          <input type="text" id="docName" placeholder="Name" required
+            style="width: 100%; margin-bottom: 1rem; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+        </div>
+        <div class="input-group">
+          <input type="email" id="docEmail" placeholder="Email" required
+            style="width: 100%; margin-bottom: 1rem; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+        </div>
+        <div class="input-group">
+          <input type="text" id="docPesel" placeholder="PESEL" maxlength="11"
+            style="width: 100%; margin-bottom: 1rem; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+        </div>
+        <div class="input-group">
+          <input type="password" id="docPass" placeholder="Password (Leave blank if not changing)"
+            style="width: 100%; margin-bottom: 1rem; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+        </div>
+        <div class="input-group">
+          <select id="docSpec" required
+            style="width: 100%; margin-bottom: 1rem; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+            <option value="" disabled selected>Specialty</option>
+            <option value="Cardiologist">Cardiologist</option>
+            <option value="Neurologist">Neurologist</option>
+            <option value="Dermatologist">Dermatologist</option>
+            <option value="Pediatrician">Pediatrician</option>
+            <option value="Oncologist">Oncologist</option>
+            <option value="Orthopedic_Surgeon">Orthopedic Surgeon</option>
+            <option value="Psychiatrist">Psychiatrist</option>
+            <option value="General_Surgeon">General Surgeon</option>
+            <option value="Endocrinologist">Endocrinologist</option>
+            <option value="Radiologist">Radiologist</option>
+            <option value="Gynecologist">Gynecologist</option>
+            <option value="Urologist">Urologist</option>
+          </select>
+        </div>
+        <textarea id="docBio" placeholder="Bio"
+          style="width: 100%; margin-bottom: 1rem; padding: 10px; border: 1px solid #ddd; border-radius: 5px;"></textarea>
+        <button type="submit" class="btn-primary" style="width: 100%;">Save</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    document.body.classList.add('admin-page');
+  </script>
+</body>
+
+</html>

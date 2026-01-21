@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare Plus | Modern Healthcare</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header id="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="images/hospital-logo.png" alt="MediCare Logo">
+                <span>MediCare<span>Plus</span></span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#doctors">Specials</a></li>
+                    <li><a href="#appointment">Book Now</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><button id="adminLoginBtn" class="btn-outline">Staff Login</button></li>
+                </ul>
+                <div class="hamburger">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="images/hospital.png" alt="Modern Hospital Background">
+            <div class="overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <h1>Advanced Healthcare<br>For Your Family</h1>
+            <p>Experience world-class medical services with our team of expert doctors. Quick appointments, no login
+                required.</p>
+            <div class="hero-btns">
+                <a href="#appointment" class="btn-primary">Make Appointment</a>
+                <a href="#check-status" class="btn-secondary">Check Status</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats / Features Section -->
+    <section class="features">
+        <div class="container feature-grid">
+            <div class="feature-card">
+                <i class='bx bx-user-plus'></i>
+                <h3>Expert Doctors</h3>
+                <p>Top-tier specialists available.</p>
+            </div>
+            <div class="feature-card">
+                <i class='bx bx-time-five'></i>
+                <h3>24/7 Service</h3>
+                <p>Always here when you need us.</p>
+            </div>
+            <div class="feature-card">
+                <i class='bx bx-calendar-check'></i>
+                <h3>Easy Booking</h3>
+                <p>No account needed. Just book.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Doctors Section -->
+    <section id="doctors" class="doctors">
+        <div class="container">
+            <div class="section-header">
+                <!-- Added section-header again for consistent spacing if needed, but user didn't provide it. User provided h2 inside container. I'll stick to user logic but keep it clean. -->
+                <h2>Our Specialists</h2>
+                <p>Scroll to see all our experts.</p>
+            </div>
+            <div class="doctor-cards">
+                <!-- Doctor 1 -->
+                <div class="doctor-card">
+                    <img src="images/doctor2.png" alt="Dr. Sarah Johnson">
+                    <div class="doctor-info">
+                        <h3>Dr. Sarah Johnson</h3>
+                        <p>Cardiologist</p>
+                    </div>
+                    <div class="doctor-hover">
+                        <h3>Dr. Sarah Johnson</h3>
+                        <p>As an expert cardiologist with over 10 years of experience in cardiovascular diseases.
+                            Specialized in coronary artery diseases, heart failure, and hypertension treatment. Provides
+                            regular check-ups and cardiac health monitoring services.</p>
+                    </div>
+                </div>
+                <!-- Doctor 2 -->
+                <div class="doctor-card">
+                    <img src="images/doctor1.png" alt="Dr. Michael Brown">
+                    <div class="doctor-info">
+                        <h3>Dr. Michael Brown</h3>
+                        <p>Neurologist</p>
+                    </div>
+                    <div class="doctor-hover">
+                        <h3>Dr. Michael Brown</h3>
+                        <p>Experienced neurologist specializing in brain and nervous system disorders. Expert in
+                            treating headaches, migraines, epilepsy, multiple sclerosis, and Parkinson's disease.
+                            Implements modern diagnostic methods and treatment protocols.</p>
+                    </div>
+                </div>
+                <!-- Doctor 3 -->
+                <div class="doctor-card">
+                    <img src="images/doctor3.png" alt="Dr. Emily Davis">
+                    <div class="doctor-info">
+                        <h3>Dr. Emily Davis</h3>
+                        <p>Dermatologist</p>
+                    </div>
+                    <div class="doctor-hover">
+                        <h3>Dr. Emily Davis</h3>
+                        <p>Specialist in dermatology and aesthetic dermatology. Extensive experience in treating acne,
+                            eczema, psoriasis, and anti-aging applications. Provides laser treatments and modern
+                            skincare procedures using advanced techniques.</p>
+                    </div>
+                </div>
+                <!-- Doctor 4 -->
+                <div class="doctor-card">
+                    <img src="images/doctor8.png" alt="Dr. James Wilson">
+                    <div class="doctor-info">
+                        <h3>Dr. James Wilson</h3>
+                        <p>Pediatrician</p>
+                    </div>
+                    <div class="doctor-hover">
+                        <h3>Dr. James Wilson</h3>
+                        <p>Pediatric specialist providing comprehensive care for children aged 0-18. Expert in growth
+                            and development monitoring, vaccinations, child nutrition, and chronic disease management.
+                            Embraces a family-centered pediatric care approach.</p>
+                    </div>
+                </div>
+                <!-- Doctor 5 -->
+                <div class="doctor-card">
+                    <img src="images/doctor4.png" alt="Dr. Olivia Martinez">
+                    <div class="doctor-info">
+                        <h3>Dr. Olivia Martinez</h3>
+                        <p>Oncologist</p>
+                    </div>
+                    <div class="doctor-hover">
+                        <h3>Dr. Olivia Martinez</h3>
+                        <p>Medical oncologist specialized in cancer treatment and patient care. Extensive experience in
+                            chemotherapy, immunotherapy, and targeted treatments. Known for patient-centered approach
+                            and multidisciplinary treatment planning.</p>
+                    </div>
+                </div>
+                <!-- Doctor 6 -->
+                <div class="doctor-card">
+                    <img src="images/doctor9.png" alt="Dr. Daniel Lee">
+                    <div class="doctor-info">
+                        <h3>Dr. Daniel Lee</h3>
+                        <p>Orthopedic Surgeon</p>
+                    </div>
+                    <div class="doctor-hover">
+                        <h3>Dr. Daniel Lee</h3>
+                        <p>Orthopedic surgeon specialized in joint and bone surgery. Advanced expertise in knee and hip
+                            replacement, sports injuries, spine surgery, and arthroscopic procedures. Implements
+                            minimally invasive surgical techniques.</p>
+                    </div>
+                </div>
+                <!-- Doctor 7 -->
+                <div class="doctor-card">
+                    <img src="images/doctor5.png" alt="Dr. Ava Taylor">
+                    <div class="doctor-info">
+                        <h3>Dr. Ava Taylor</h3>
+                        <p>Psychiatrist</p>
+                    </div>
+                    <div class="doctor-hover">
+                        <h3>Dr. Ava Taylor</h3>
+                        <p>Experienced psychiatrist in mental health and psychotherapy. Specialized in treating
+                            depression, anxiety, bipolar disorder, and post-traumatic stress disorder. Implements
+                            holistic treatment approaches and modern therapy techniques.</p>
+                    </div>
+                </div>
+                <!-- Doctor 8 -->
+                <div class="doctor-card">
+                    <img src="images/doctor10.png" alt="Dr. Gregory House">
+                    <div class="doctor-info">
+                        <h3>Dr. Gregory House</h3>
+                        <p>General Surgeon</p>
+                    </div>
+                    <div class="doctor-hover">
+                        <h3>Dr. Gregory House</h3>
+                        <p>General surgeon performing a wide range of surgical operations. Specialized in laparoscopic
+                            surgery, breast surgery, thyroid surgery, and gastrointestinal system surgery. Utilizes
+                            modern surgical techniques and minimally invasive approaches.</p>
+                    </div>
+                </div>
+                <!-- Doctor 9 -->
+                <div class="doctor-card">
+                    <img src="images/doctor6.png" alt="Dr. Sophia Clark">
+                    <div class="doctor-info">
+                        <h3>Dr. Sophia Clark</h3>
+                        <p>Endocrinologist</p>
+                    </div>
+                    <div class="doctor-hover">
+                        <h3>Dr. Sophia Clark</h3>
+                        <p>Endocrinologist specialized in hormonal and metabolic disorders. Extensive experience in
+                            diabetes, thyroid diseases, obesity, and metabolic syndrome. Also provides patient education
+                            and lifestyle modification counseling.</p>
+                    </div>
+                </div>
+                <!-- Doctor 10 -->
+                <div class="doctor-card">
+                    <img src="images/doctor11.png" alt="Dr. Benjamin Wright">
+                    <div class="doctor-info">
+                        <h3>Dr. Benjamin Wright</h3>
+                        <p>Radiologist</p>
+                    </div>
+                    <div class="doctor-hover">
+                        <h3>Dr. Benjamin Wright</h3>
+                        <p>Radiology specialist expert in modern imaging techniques. Experienced in MRI, CT, ultrasound,
+                            and mammography advanced imaging methods. Particularly specialized in neuroradiology and
+                            oncological imaging.</p>
+                    </div>
+                </div>
+                <!-- Doctor 11 -->
+                <div class="doctor-card">
+                    <img src="images/doctor7.png" alt="Dr. Mia Scott">
+                    <div class="doctor-info">
+                        <h3>Dr. Mia Scott</h3>
+                        <p>Gynecologist</p>
+                    </div>
+                    <div class="doctor-hover">
+                        <h3>Dr. Mia Scott</h3>
+                        <p>Obstetrics and gynecology specialist providing comprehensive women's healthcare. Expert in
+                            pregnancy care, childbirth, gynecological surgeries, and infertility treatment. Delivers
+                            patient-centered care using modern diagnostic and treatment methods.</p>
+                    </div>
+                </div>
+                <!-- Doctor 12 -->
+                <div class="doctor-card">
+                    <img src="images/doctor12.png" alt="Dr. Ethan Moore">
+                    <div class="doctor-info">
+                        <h3>Dr. Ethan Moore</h3>
+                        <p>Urologist</p>
+                    </div>
+                    <div class="doctor-hover">
+                        <h3>Dr. Ethan Moore</h3>
+                        <p>Urologist specialized in urinary tract and male reproductive system disorders. Experienced in
+                            prostate diseases, kidney stones, bladder problems, and male infertility. Performs minimally
+                            invasive urological surgeries and laser treatments.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointment" class="appointment-section">
+        <div class="container">
+            <div class="appointment-wrapper">
+                <div class="form-content">
+                    <h2>Book Your Visit</h2>
+                    <p>Fill in the form below. No login required.</p>
+                    <form id="appointmentForm">
+                        <div class="input-group">
+                            <input type="text" name="patientName" placeholder="Full Name" required>
+                            <input type="text" name="pesel" placeholder="PESEL Number" required maxlength="11"
+                                pattern="\d{11}" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+                        </div>
+                        <div class="input-group">
+                            <select name="specialty" id="specialty" required>
+                                <option value="" disabled selected>Select Specialty</option>
+                                <option value="Cardiologist">Cardiologist</option>
+                                <option value="Neurologist">Neurologist</option>
+                                <option value="Dermatologist">Dermatologist</option>
+                                <option value="Pediatrician">Pediatrician</option>
+                                <option value="Oncologist">Oncologist</option>
+                                <option value="Orthopedic_Surgeon">Orthopedic Surgeon</option>
+                                <option value="Psychiatrist">Psychiatrist</option>
+                                <option value="General_Surgeon">General Surgeon</option>
+                                <option value="Endocrinologist">Endocrinologist</option>
+                                <option value="Radiologist">Radiologist</option>
+                                <option value="Gynecologist">Gynecologist</option>
+                                <option value="Urologist">Urologist</option>
+                            </select>
+                            <select name="doctor" id="doctor" required disabled>
+                                <option value="" disabled selected>Select Doctor</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <input type="date" name="date" id="date" required>
+                            <select name="time" id="time" required disabled>
+                                <option value="" disabled selected>Select Time</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-submit">Confirm Appointment</button>
+                    </form>
+                    <div id="confirmationMessage" class="success-msg hidden">
+                        <i class='bx bx-check-circle'></i>
+                        <span>Appointment Booked! ID: <strong id="appointmentNumber"></strong></span>
+                    </div>
+                </div>
+                <!-- Optional: Image side -->
+                <div class="form-visual">
+                    <img src="images/doctor6.png" alt="Appointment Visual">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Check Status Section -->
+    <section id="check-status" class="status-section">
+        <div class="container">
+            <div class="status-box">
+                <h2><i class='bx bx-search-alt'></i> Check Appointment</h2>
+                <p>Have you already booked? Enter your PESEL to check status.</p>
+                <form id="checkStatusForm">
+                    <input type="text" id="checkPesel" placeholder="Enter your PESEL" required maxlength="11"
+                        pattern="\d{11}" oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+                    <button type="submit"><i class='bx bx-right-arrow-alt'></i></button>
+                </form>
+                <div id="statusResults" class="results-area hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <p>Have questions? We are here to help.</p>
+            </div>
+            <div class="contact-wrapper">
+                <form id="contact-form" class="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <textarea id="message" rows="5" placeholder="How can we help you?" required></textarea>
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>MediCare<span>Plus</span></h3>
+                <p>Providing quality healthcare for everyone.</p>
+            </div>
+            <div class="footer-contact">
+                <p><i class='bx bx-phone'></i> +48 111 111 111</p>
+                <p><i class='bx bx-envelope'></i> contact@wsbproject.com</p>
+                <p><i class='bx bx-map'></i> Poznan, Poland</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 MediCare Plus. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Auth Modal -->
+    <div id="authModal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <h2 id="modalTitle">Staff Login</h2>
+            </div>
+            <form id="loginForm">
+                <div class="input-field">
+                    <i class='bx bx-envelope'></i>
+                    <input type="email" id="loginEmail" placeholder="Email" required>
+                </div>
+                <div class="input-field">
+                    <i class='bx bx-lock-alt'></i>
+                    <input type="password" id="loginPass" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn-modal">Login</button>
+            </form>
+            <div id="authError" class="error-text hidden"></div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <!-- Helper scripts for doctor lists kept for simplicity, logic moved to script.js -->
+    <script src="script.js"></script>
+</body>
+
+</html>

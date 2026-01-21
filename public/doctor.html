@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard | MediCare Plus</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .dashboard-container {
+            padding-top: 100px;
+        }
+
+        .data-list {
+            margin-top: 1rem;
+        }
+
+        .data-item {
+            background: #fff;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+
+<body>
+    <header id="header">
+        <div class="container">
+            <a href="/" class="logo">
+                <span>MediCare<span>Plus</span> Doctor</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><span id="docNameDisplay" style="color: var(--primary); font-weight: 600;">Doctor</span></li>
+                    <li><button id="logoutBtn" class="btn-outline">Logout</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container dashboard-container">
+        <h1>My Schedule</h1>
+        <div id="doctorAppointmentsList" class="data-list">Loading...</div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.body.classList.add('doctor-page');
+    </script>
+</body>
+
+</html>
